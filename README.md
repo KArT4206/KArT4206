@@ -92,16 +92,16 @@ focus:     [AI/ML, full-stack, cybersecurity, embedded systems, research]
 <tr>
 <td width="50%" valign="top">
 
-**[Haier TV Clean Home](https://github.com/KArT4206/Haier-TV-Clean-Home)**<br>
-<sub>Haier MatrixTV DE (Google TV 14) debloat and Apple TV-style launcher with a Remotes & Accessories shortcut, built on Gathin23/cleanyourtv</sub>
+**[NutriTrack](https://github.com/KArT4206/NutriTrack)**<br>
+<sub>NutriTrack: dish recognition for hospital meal trays - accuracy per dish, datasets and image counts</sub>
 
-
+`clip` `computer-vision` `food-recognition` `hospital`
 
 </td>
 <td width="50%" valign="top">
 
-**[VIT Chennai Techtonic](https://github.com/KArT4206/VIT_Chennai_Techtonic)**<br>
-<sub>Samsung PRISM XR Hackathon 2026, Track 1 (Team Techtonic, VIT Chennai): synthetic eye movement & virtual camera rendering in Blender</sub>
+**[Haier TV Clean Home](https://github.com/KArT4206/Haier-TV-Clean-Home)**<br>
+<sub>Haier MatrixTV DE (Google TV 14) debloat and Apple TV-style launcher with a Remotes & Accessories shortcut, built on Gathin23/cleanyourtv</sub>
 
 
 
@@ -110,18 +110,18 @@ focus:     [AI/ML, full-stack, cybersecurity, embedded systems, research]
 <tr>
 <td width="50%" valign="top">
 
-**[Sovereign HRMS](https://github.com/KArT4206/Sovereign-HRMS)**<br>
-<sub>Enterprise multi-tenant HRMS with no-code control centre (live demo)</sub>
+**[VIT Chennai Techtonic](https://github.com/KArT4206/VIT_Chennai_Techtonic)**<br>
+<sub>Samsung PRISM XR Hackathon 2026, Track 1 (Team Techtonic, VIT Chennai): synthetic eye movement & virtual camera rendering in Blender</sub>
 
-`hrms` `multi-tenant` `payroll` `react`
+
 
 </td>
 <td width="50%" valign="top">
 
-**[Smart Enterprise Procurement System](https://github.com/KArT4206/Smart-Enterprise-Procurement-System)**<br>
-<sub>Enterprise Source-to-Pay platform: rule-based approvals, RFQs, POs, goods receipt, 3-way invoice matching</sub>
+**[Sovereign HRMS](https://github.com/KArT4206/Sovereign-HRMS)**<br>
+<sub>Enterprise multi-tenant HRMS with no-code control centre (live demo)</sub>
 
-`erp` `java` `jwt` `postgresql`
+`hrms` `multi-tenant` `payroll` `react`
 
 </td>
 </tr>
@@ -190,10 +190,11 @@ focus:     [AI/ML, full-stack, cybersecurity, embedded systems, research]
 </details>
 
 <details open>
-<summary><b>Other projects</b> · 2</summary>
+<summary><b>Other projects</b> · 3</summary>
 
 | Project | What it does | Updated | |
 |---|---|---|---|
+| [NutriTrack](https://github.com/KArT4206/NutriTrack) | NutriTrack: dish recognition for hospital meal trays - accuracy per dish, datasets and image counts | 2026-12-10 | [Repo](https://github.com/KArT4206/NutriTrack) |
 | [Haier TV Clean Home](https://github.com/KArT4206/Haier-TV-Clean-Home) | Haier MatrixTV DE (Google TV 14) debloat and Apple TV-style launcher with a Remotes & Accessories shortcut, built on Gathin23/cleanyourtv | 2026-11-24 | [Repo](https://github.com/KArT4206/Haier-TV-Clean-Home) |
 | [VIT Chennai Techtonic](https://github.com/KArT4206/VIT_Chennai_Techtonic) | Samsung PRISM XR Hackathon 2026, Track 1 (Team Techtonic, VIT Chennai): synthetic eye movement & virtual camera rendering in Blender | 2026-11-22 | [Repo](https://github.com/KArT4206/VIT_Chennai_Techtonic) |
 
@@ -251,13 +252,13 @@ focus:     [AI/ML, full-stack, cybersecurity, embedded systems, research]
 
 <!-- STATS:START -->
 <p align="center">
-<img src="https://img.shields.io/badge/public%20projects-18-0f172a?style=for-the-badge&labelColor=1d4ed8" alt="public projects">
+<img src="https://img.shields.io/badge/public%20projects-19-0f172a?style=for-the-badge&labelColor=1d4ed8" alt="public projects">
 <img src="https://img.shields.io/badge/stars-15-0f172a?style=for-the-badge&labelColor=b45309" alt="stars">
 <img src="https://img.shields.io/badge/followers-25-0f172a?style=for-the-badge&labelColor=047857" alt="followers">
 <img src="https://img.shields.io/badge/on%20GitHub%20since-2024-0f172a?style=for-the-badge&labelColor=7c3aed" alt="since">
 </p>
 
-<p align="center"><sub>Project list refreshed automatically · last run 10 Dec 2026, 11:44 UTC</sub></p>
+<p align="center"><sub>Project list refreshed automatically · last run 11 Dec 2026, 04:52 UTC</sub></p>
 <!-- STATS:END -->
 
 <p align="center">
