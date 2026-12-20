@@ -92,12 +92,22 @@ focus:     [AI/ML, full-stack, cybersecurity, embedded systems, research]
 <tr>
 <td width="50%" valign="top">
 
+**[Thirumanam Matrimony](https://github.com/KArT4206/Thirumanam-Matrimony)**<br>
+<sub>Verified community matrimony platform: web portal, staff console, Android/iOS apps</sub>
+
+`expo` `matchmaking` `matrimony` `nextjs`
+
+</td>
+<td width="50%" valign="top">
+
 **[NutriTrack](https://github.com/KArT4206/NutriTrack)**<br>
 <sub>NutriTrack: dish recognition for hospital meal trays - accuracy per dish, datasets and image counts</sub>
 
 `clip` `computer-vision` `food-recognition` `hospital`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[Haier TV Clean Home](https://github.com/KArT4206/Haier-TV-Clean-Home)**<br>
@@ -106,22 +116,12 @@ focus:     [AI/ML, full-stack, cybersecurity, embedded systems, research]
 
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **[VIT Chennai Techtonic](https://github.com/KArT4206/VIT_Chennai_Techtonic)**<br>
 <sub>Samsung PRISM XR Hackathon 2026, Track 1 (Team Techtonic, VIT Chennai): synthetic eye movement & virtual camera rendering in Blender</sub>
 
 
-
-</td>
-<td width="50%" valign="top">
-
-**[Sovereign HRMS](https://github.com/KArT4206/Sovereign-HRMS)**<br>
-<sub>Enterprise multi-tenant HRMS with no-code control centre (live demo)</sub>
-
-`hrms` `multi-tenant` `payroll` `react`
 
 </td>
 </tr>
@@ -177,10 +177,11 @@ focus:     [AI/ML, full-stack, cybersecurity, embedded systems, research]
 </details>
 
 <details open>
-<summary><b>Web & full-stack</b> · 5</summary>
+<summary><b>Web & full-stack</b> · 6</summary>
 
 | Project | What it does | Updated | |
 |---|---|---|---|
+| [Thirumanam Matrimony](https://github.com/KArT4206/Thirumanam-Matrimony) | Verified community matrimony platform: web portal, staff console, Android/iOS apps | 2026-12-20 | [Repo](https://github.com/KArT4206/Thirumanam-Matrimony) · [Live / docs](https://kart4206.github.io/Thirumanam-Matrimony/) |
 | [Vibe hive SocialBloggingMadeEasy](https://github.com/KArT4206/Vibe-hive_SocialBloggingMadeEasy) | VibeHive is a web-based platform that connects people through real-time chat and blogs. It features secure login, admin controls, blog… | 2026-11-24 | [Repo](https://github.com/KArT4206/Vibe-hive_SocialBloggingMadeEasy) |
 | [wp ornaments](https://github.com/KArT4206/wp-ornaments) | 3D jewellery e-commerce store for WP Ornaments — Next.js, React Three Fiber, Supabase, Razorpay | 2026-11-24 | [Repo](https://github.com/KArT4206/wp-ornaments) · [Live / docs](https://wp-project-orpin.vercel.app/) |
 | [Sovereign HRMS](https://github.com/KArT4206/Sovereign-HRMS) | Enterprise multi-tenant HRMS with no-code control centre (live demo) | 2026-11-24 | [Repo](https://github.com/KArT4206/Sovereign-HRMS) · [Live / docs](https://sovereign-hrms-demo.vercel.app) |
@@ -252,13 +253,13 @@ focus:     [AI/ML, full-stack, cybersecurity, embedded systems, research]
 
 <!-- STATS:START -->
 <p align="center">
-<img src="https://img.shields.io/badge/public%20projects-19-0f172a?style=for-the-badge&labelColor=1d4ed8" alt="public projects">
+<img src="https://img.shields.io/badge/public%20projects-20-0f172a?style=for-the-badge&labelColor=1d4ed8" alt="public projects">
 <img src="https://img.shields.io/badge/stars-15-0f172a?style=for-the-badge&labelColor=b45309" alt="stars">
 <img src="https://img.shields.io/badge/followers-26-0f172a?style=for-the-badge&labelColor=047857" alt="followers">
 <img src="https://img.shields.io/badge/on%20GitHub%20since-2024-0f172a?style=for-the-badge&labelColor=7c3aed" alt="since">
 </p>
 
-<p align="center"><sub>Project list refreshed automatically · last run 13 Dec 2026, 07:07 UTC</sub></p>
+<p align="center"><sub>Project list refreshed automatically · last run 20 Dec 2026, 16:24 UTC</sub></p>
 <!-- STATS:END -->
 
 <p align="center">
